@@ -349,6 +349,8 @@ body {
   flex-grow: 1;
 }
 
+.card p a { color: var(--accent); }
+
 .card-meta {
   display: flex;
   justify-content: space-between;
