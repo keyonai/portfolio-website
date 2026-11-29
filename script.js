@@ -1,6 +1,6 @@
 const projects = [
   {
-    name: "Document-Q-A-RAG-API-Service",
+    name: "Document Q&A RAG API Service",
     description: "FastAPI service for asking questions about pharmaceutical PDFs. It splits a file into separate documents, classifies each one, and answers with page citations using a local Qwen 2.5 model. Scored 20/20 on a 20-question evaluation, with tests, CI, and Docker.",
     language: "Python",
     category: "ai-rag",
@@ -13,7 +13,7 @@ const projects = [
     }
   },
   {
-    name: "Predictive-Maintenance-RUL-Turbofan",
+    name: "Predictive Maintenance RUL Turbofan",
     description: "Predicts how many cycles a jet engine has left before failure using NASA's C-MAPSS data. A PyTorch LSTM (test RMSE 14.75) beat a Random Forest baseline (18.15) by about 19%.",
     language: "Python",
     category: "ai-rag",
@@ -21,7 +21,7 @@ const projects = [
     url: "https://github.com/keyonai/Predictive-Maintenance-RUL-Turbofan"
   },
   {
-    name: "Time-Series-Anomaly-Detection-Pump-Sensor-Data",
+    name: "Time Series Anomaly Detection Pump Sensor Data",
     description: "Unsupervised anomaly detection that flags abnormal pump sensor behavior ahead of failures. An LSTM autoencoder caught 3 of 7 failures with a 0.3% false positive rate, compared with 1 of 7 and 2.5% for Isolation Forest.",
     language: "Python",
     category: "ai-rag",
@@ -29,7 +29,7 @@ const projects = [
     url: "https://github.com/keyonai/Time-Series-Anomaly-Detection-Pump-Sensor-Data-"
   },
   {
-    name: "Document-Q-A-System-with-Intelligent-RAG-Pipeline",
+    name: "Document Q&A System with Intelligent RAG Pipeline",
     description: "Extern final project. Ask plain-English questions about pharmaceutical PDFs: it classifies pages by document type, routes each question to a matching FAISS index, and answers with cited sources using a 4-bit Qwen 2.5 7B in a Gradio app.",
     language: "Python",
     category: "ai-rag",
@@ -42,7 +42,7 @@ const projects = [
     }
   },
   {
-    name: "page-level-metadata-with-opensource",
+    name: "Page Level Metadata with Open Source",
     description: "Finds where each document starts and ends inside a multi-document pharmaceutical PDF and labels every page with its document type, using Mistral-7B with no API key.",
     language: "Python",
     category: "ai-rag",
@@ -50,7 +50,7 @@ const projects = [
     url: "https://github.com/keyonai/page-level-metadata-with-opensource"
   },
   {
-    name: "RAG-chatbot-experiments",
+    name: "RAG Chatbot Experiments",
     description: "Three notebooks exploring Retrieval-Augmented Generation with LlamaIndex: a basic Gemini chatbot, a full RAG pipeline, and a version built on open-source models.",
     language: "Python",
     category: "ai-rag",
@@ -58,7 +58,7 @@ const projects = [
     url: "https://github.com/keyonai/RAG-chatbot-experiments"
   },
   {
-    name: "pytorch-ml-projects",
+    name: "PyTorch ML Projects",
     description: "An ongoing series of five PyTorch projects I'm building as time allows to keep up my skills and understanding. The first classifies rice type from tabular grain measurements (about 18,000 rows) with 98.75% test accuracy.",
     language: "Python",
     category: "ai-rag",
@@ -66,7 +66,7 @@ const projects = [
     url: "https://github.com/keyonai/pytorch-ml-projects"
   },
   {
-    name: "loan-approval-prediction-ml",
+    name: "Loan Approval Prediction ML",
     description: "Trains and compares four classifiers on loan approval data: Logistic Regression, K-Nearest Neighbors, Random Forest, and Support Vector Classifier.",
     language: "Python",
     category: "ai-rag",
@@ -74,7 +74,7 @@ const projects = [
     url: "https://github.com/keyonai/loan-approval-prediction-ml"
   },
   {
-    name: "image-segmentation-sam",
+    name: "Image Segmentation SAM",
     description: "Click any object in an image, video, or webcam feed and Meta's Segment Anything Model (MobileSAM by default) draws a pixel-accurate mask around it.",
     language: "Python",
     category: "computer-vision",
@@ -82,7 +82,7 @@ const projects = [
     url: "https://github.com/keyonai/image-segmentation-sam"
   },
   {
-    name: "optical-flow-cpp",
+    name: "Optical Flow C++",
     description: "Real-time motion visualization in C++ using the RAFT optical flow model (LibTorch) on webcam frames, with arrows for movement and color for direction.",
     language: "C++",
     category: "computer-vision",
@@ -90,7 +90,7 @@ const projects = [
     url: "https://github.com/keyonai/optical-flow-cpp"
   },
   {
-    name: "OCR-practice",
+    name: "OCR Practice",
     description: "Side-by-side comparison of Tesseract, PaddleOCR, and EasyOCR on real documents, with bounding box visualization and a scanned PDF analysis.",
     language: "Python",
     category: "computer-vision",
@@ -98,7 +98,7 @@ const projects = [
     url: "https://github.com/keyonai/OCR-practice"
   },
   {
-    name: "air-drawing-mediapipe",
+    name: "Air Drawing MediaPipe",
     description: "Draw in the air with your webcam: MediaPipe hand tracking lets you point to draw, use a peace sign to erase, make a fist to lift the pen, and hover to change colors.",
     language: "Python",
     category: "computer-vision",
@@ -106,7 +106,7 @@ const projects = [
     url: "https://github.com/keyonai/air-drawing-mediapipe"
   },
   {
-    name: "yolo-midas-cpp",
+    name: "YOLO MiDaS C++",
     description: "Real-time C++ app combining YOLOv8 object detection with MiDaS depth estimation, labeling each detected object as Close, Mid, or Far.",
     language: "C++",
     category: "computer-vision",
@@ -114,7 +114,7 @@ const projects = [
     url: "https://github.com/keyonai/yolo-midas-cpp"
   },
   {
-    name: "depth-estimation-midas-pytorch",
+    name: "Depth Estimation MiDaS PyTorch",
     description: "Generates a depth map from a single RGB image or webcam feed using Intel's MiDaS model, with no depth camera needed.",
     language: "Python",
     category: "computer-vision",
@@ -122,7 +122,7 @@ const projects = [
     url: "https://github.com/keyonai/depth-estimation-midas-pytorch"
   },
   {
-    name: "robot-perception-yolo-opencv",
+    name: "Robot Perception YOLO OpenCV",
     description: "Real-time object detection with YOLOv8 and OpenCV, showing bounding boxes, class labels, and confidence scores, built as part of a robotics perception pipeline.",
     language: "Python",
     category: "computer-vision",
@@ -130,7 +130,7 @@ const projects = [
     url: "https://github.com/keyonai/robot-perception-yolo-opencv"
   },
   {
-    name: "image-preproccesing-opencv",
+    name: "Image Preprocessing OpenCV",
     description: "Cleans up a noisy scanned document with OpenCV using denoising, contrast enhancement, and Otsu thresholding.",
     language: "Python",
     category: "computer-vision",
@@ -138,7 +138,7 @@ const projects = [
     url: "https://github.com/keyonai/image-preproccesing-opencv"
   },
   {
-    name: "License-Plate-Recognition",
+    name: "License Plate Recognition",
     description: "Extracts license plate text from vehicle photos with OpenCV, running Tesseract and EasyOCR on the same images to compare results.",
     language: "Python",
     category: "computer-vision",
