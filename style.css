@@ -519,3 +519,39 @@ section[id] { scroll-margin-top: 64px; }
   .dist-row { grid-template-columns: 110px 1fr 24px; }
   .main-nav a { margin-left: 16px; font-size: 0.85rem; }
 }
+
+.group-title { font-size: 1.15rem; margin: 40px 0 16px; }
+
+.more-list { list-style: none; margin: 0; padding: 0; }
+.more-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.more-list a { color: var(--text); text-decoration: none; }
+.more-list a:hover { color: var(--accent); }
+
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    gap: 8px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  .logo { white-space: nowrap; }
+  .main-nav a { margin: 0 8px; }
+  section[id] { scroll-margin-top: 90px; }
+}
+
+.card.planned { background: transparent; border-style: dashed; }
+.card.planned h3 { color: var(--text-dim); }
+.planned-tag {
+  align-self: flex-start;
+  color: var(--text-dim);
+  background: transparent;
+  border: 1px dashed var(--text-dim);
+}

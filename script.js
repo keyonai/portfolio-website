@@ -1,7 +1,7 @@
 const projects = [
   {
     name: "Bumperbot",
-    description: "In progress. A differential-drive mobile robot in ROS 2 Jazzy and C++, designed to run on a Raspberry Pi and Arduino and to be simulated in Gazebo. The workspace is set up, with odometry, sensor fusion, SLAM, and Nav2 navigation on the roadmap. Robot design adapted from AntoBrandi's Bumperbot.",
+    description: "In progress. A differential-drive mobile robot in ROS 2 Jazzy and C++, designed to run on a Raspberry Pi and Arduino and to be simulated in Gazebo. Odometry, sensor fusion, SLAM, and Nav2 navigation are on the roadmap. Robot design adapted from AntoBrandi's Bumperbot.",
     language: "C++",
     category: "robotics",
     video: null,
@@ -29,7 +29,7 @@ const projects = [
     }
   },
   {
-    name: "Predictive Maintenance RUL Turbofan",
+    name: "Jet Engine Remaining-Life Prediction",
     description: "Predicts how many cycles a jet engine has left before failure using NASA's C-MAPSS data. A PyTorch LSTM (test RMSE 14.75) beat a Random Forest baseline (18.15) by about 19%.",
     language: "Python",
     category: "ai-rag",
@@ -37,7 +37,7 @@ const projects = [
     url: "https://github.com/keyonai/Predictive-Maintenance-RUL-Turbofan"
   },
   {
-    name: "Time Series Anomaly Detection Pump Sensor Data",
+    name: "Pump Failure Anomaly Detection",
     description: "Unsupervised anomaly detection that flags abnormal pump sensor behavior ahead of failures. An LSTM autoencoder caught 3 of 7 failures with a 0.3% false positive rate, compared with 1 of 7 and 2.5% for Isolation Forest.",
     language: "Python",
     category: "ai-rag",
@@ -45,7 +45,7 @@ const projects = [
     url: "https://github.com/keyonai/Time-Series-Anomaly-Detection-Pump-Sensor-Data-"
   },
   {
-    name: "Document Q&A System with Intelligent RAG Pipeline",
+    name: "Document Q&A Notebook (Pfizer Externship)",
     description: "Extern final project. Ask plain-English questions about pharmaceutical PDFs: it classifies pages by document type, routes each question to a matching FAISS index, and answers with cited sources using a 4-bit Qwen 2.5 7B in a Gradio app.",
     language: "Python",
     category: "ai-rag",
@@ -58,7 +58,7 @@ const projects = [
     }
   },
   {
-    name: "Page Level Metadata with Open Source",
+    name: "PDF Page Classification with Mistral-7B",
     description: "Finds where each document starts and ends inside a multi-document pharmaceutical PDF and labels every page with its document type, using Mistral-7B with no API key.",
     language: "Python",
     category: "ai-rag",
@@ -82,7 +82,7 @@ const projects = [
     url: "https://github.com/keyonai/pytorch-ml-projects"
   },
   {
-    name: "Loan Approval Prediction ML",
+    name: "Loan Approval Prediction",
     description: "Trains and compares four classifiers on loan approval data: Logistic Regression, K-Nearest Neighbors, Random Forest, and Support Vector Classifier.",
     language: "Python",
     category: "ai-rag",
@@ -90,7 +90,7 @@ const projects = [
     url: "https://github.com/keyonai/loan-approval-prediction-ml"
   },
   {
-    name: "Image Segmentation SAM",
+    name: "Click-to-Segment with SAM",
     description: "Click any object in an image, video, or webcam feed and Meta's Segment Anything Model (MobileSAM by default) draws a pixel-accurate mask around it.",
     language: "Python",
     category: "computer-vision",
@@ -98,7 +98,7 @@ const projects = [
     url: "https://github.com/keyonai/image-segmentation-sam"
   },
   {
-    name: "Optical Flow C++",
+    name: "Real-Time Optical Flow in C++",
     description: "Real-time motion visualization in C++ using the RAFT optical flow model (LibTorch) on webcam frames, with arrows for movement and color for direction.",
     language: "C++",
     category: "computer-vision",
@@ -122,7 +122,7 @@ const projects = [
     url: "https://github.com/keyonai/air-drawing-mediapipe"
   },
   {
-    name: "YOLO MiDaS C++",
+    name: "Depth-Aware Object Detection with YOLO + MiDaS",
     description: "Real-time C++ app combining YOLOv8 object detection with MiDaS depth estimation, labeling each detected object as Close, Mid, or Far by its relative depth in the scene.",
     language: "C++",
     category: "computer-vision",
@@ -130,7 +130,7 @@ const projects = [
     url: "https://github.com/keyonai/yolo-midas-cpp"
   },
   {
-    name: "Depth Estimation MiDaS PyTorch",
+    name: "MiDaS Depth Estimation",
     description: "Generates a depth map from a single RGB image or webcam feed using Intel's MiDaS model, with no depth camera needed.",
     language: "Python",
     category: "computer-vision",
@@ -138,20 +138,12 @@ const projects = [
     url: "https://github.com/keyonai/depth-estimation-midas-pytorch"
   },
   {
-    name: "Robot Perception YOLO OpenCV",
+    name: "YOLOv8 Object Detection",
     description: "Real-time object detection with YOLOv8 and OpenCV, showing bounding boxes, class labels, and confidence scores, built as part of a robotics perception pipeline.",
     language: "Python",
     category: "computer-vision",
     video: null,
     url: "https://github.com/keyonai/robot-perception-yolo-opencv"
-  },
-  {
-    name: "Image Preprocessing OpenCV",
-    description: "Cleans up a noisy scanned document with OpenCV using denoising, contrast enhancement, and Otsu thresholding.",
-    language: "Python",
-    category: "computer-vision",
-    video: null,
-    url: "https://github.com/keyonai/image-preproccesing-opencv"
   },
   {
     name: "License Plate Recognition",
@@ -166,10 +158,30 @@ const projects = [
 const categoryLabels = {
   "ai-rag": "Applied AI/ML",
   "computer-vision": "Computer Vision",
-  "robotics": "Robotic Software"
+  "robotics": "Robotics Software"
 };
 
-// Add entries as { name, issuer, date, url } (url is optional).
+// Shown first, in this order.
+const featuredNames = [
+  "Depth-Aware Object Detection with YOLO + MiDaS",
+  "Real-Time Optical Flow in C++",
+  "Document Q&A RAG API Service",
+  "Pump Failure Anomaly Detection",
+  "Jet Engine Remaining-Life Prediction",
+  "Bumperbot"
+];
+
+// Listed compactly under "More projects".
+const moreNames = [
+  "Loan Approval Prediction",
+  "RAG Chatbot Experiments",
+  "License Plate Recognition",
+  "OCR Practice",
+  "YOLOv8 Object Detection",
+  "MiDaS Depth Estimation"
+];
+
+// Add entries as { name, issuer, date, url, status } (url and status are optional; status marks one not yet earned).
 const certifications = [
   {
     name: "Pfizer Advanced: AI-Powered Document Insights & Data Extraction Externship",
@@ -180,12 +192,14 @@ const certifications = [
   {
     name: "AWS Certified AI Practitioner",
     issuer: "Amazon Web Services",
-    date: "Planned for February 2027"
+    date: "February 2027",
+    status: "In progress"
   },
   {
     name: "AWS Certified Developer - Associate",
     issuer: "Amazon Web Services",
-    date: "Planned for March 2027"
+    date: "March 2027",
+    status: "Planned"
   }
 ];
 
@@ -201,8 +215,9 @@ if (certifications.length === 0) {
 } else {
   certifications.forEach(c => {
     const card = document.createElement("div");
-    card.className = "card";
+    card.className = c.status ? "card planned" : "card";
     card.innerHTML = `
+      ${c.status ? `<span class="tag planned-tag">${c.status}</span>` : ""}
       <h3>${c.name}</h3>
       <p>${c.issuer}</p>
       <span class="lang">${c.date}</span>
@@ -213,6 +228,11 @@ if (certifications.length === 0) {
 }
 
 const grid = document.getElementById("project-grid");
+const featuredBlock = document.getElementById("featured-block");
+const featuredGrid = document.getElementById("featured-grid");
+const otherHeading = document.getElementById("other-heading");
+const moreBlock = document.getElementById("more-block");
+const moreList = document.getElementById("more-list");
 const categoryTabs = document.querySelectorAll(".tabs[aria-label='Project categories'] .tab");
 const languageTabsContainer = document.getElementById("language-tabs");
 
@@ -247,47 +267,56 @@ function updateLanguageTabAvailability() {
   });
 }
 
-function renderProjects() {
-  grid.innerHTML = "";
+function createCard(p) {
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML = `
+    <div class="card-top">
+      <h3>${p.name}</h3>
+    </div>
+    <p>${p.description}${p.related ? ` ${p.related.text} <a href="${p.related.url}" target="_blank" rel="noopener">${p.related.name}</a>.` : ""}</p>
+    <div class="card-meta">
+      <span class="tag">${categoryLabels[p.category]}</span>
+      <span class="lang">${p.language}</span>
+    </div>
+    <div class="card-links">
+      <a class="card-link" href="${p.url}" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      ${p.video ? `<button class="demo-btn">▶ Watch demo</button>` : ""}
+    </div>
+  `;
+  if (p.video) {
+    card.querySelector(".demo-btn").addEventListener("click", () => openVideoModal(p));
+  }
+  return card;
+}
 
-  const list = projects.filter(p => {
+// The unfiltered view splits projects into Featured and Other; a filter shows one combined grid.
+function renderProjects() {
+  const unfiltered = activeCategory === "all" && activeLanguage === "all";
+  const matching = projects.filter(p => {
     const matchesCategory = activeCategory === "all" || p.category === activeCategory;
     const matchesLanguage = activeLanguage === "all" || p.language === activeLanguage;
     return matchesCategory && matchesLanguage;
   });
 
-  if (list.length === 0) {
-    const empty = document.createElement("p");
-    empty.className = "empty-msg";
-    empty.textContent = "No projects match this filter combination yet.";
-    grid.appendChild(empty);
-    return;
-  }
+  const featured = featuredNames.map(name => projects.find(p => p.name === name));
+  const main = matching
+    .filter(p => !moreNames.includes(p.name))
+    .filter(p => !unfiltered || !featuredNames.includes(p.name))
+    .sort((a, b) => featuredNames.includes(b.name) - featuredNames.includes(a.name));
+  const more = matching.filter(p => moreNames.includes(p.name));
 
-  list.forEach(p => {
-    const card = document.createElement("div");
-    card.className = "card";
-    card.innerHTML = `
-      <div class="card-top">
-        <h3>${p.name}</h3>
-      </div>
-      <p>${p.description}${p.related ? ` ${p.related.text} <a href="${p.related.url}" target="_blank" rel="noopener">${p.related.name}</a>.` : ""}</p>
-      <div class="card-meta">
-        <span class="tag">${categoryLabels[p.category]}</span>
-        <span class="lang">${p.language}</span>
-      </div>
-      <div class="card-links">
-        <a class="card-link" href="${p.url}" target="_blank" rel="noopener">View on GitHub &rarr;</a>
-        <button class="demo-btn" ${p.video ? "" : "disabled"}>
-          ${p.video ? "▶ Watch demo" : "Demo coming soon"}
-        </button>
-      </div>
-    `;
-    if (p.video) {
-      card.querySelector(".demo-btn").addEventListener("click", () => openVideoModal(p));
-    }
-    grid.appendChild(card);
-  });
+  featuredGrid.replaceChildren(...(unfiltered ? featured.map(createCard) : []));
+  featuredBlock.hidden = !unfiltered;
+  otherHeading.hidden = !unfiltered;
+  grid.replaceChildren(...main.map(createCard));
+
+  moreList.replaceChildren(...more.map(p => {
+    const item = document.createElement("li");
+    item.innerHTML = `<a href="${p.url}" target="_blank" rel="noopener">${p.name}</a> <span class="lang">${p.language}</span>`;
+    return item;
+  }));
+  moreBlock.hidden = more.length === 0;
 }
 
 // Video modal
