@@ -351,6 +351,10 @@ body {
 
 .card p a { color: var(--accent); }
 
+.certifications { border-top: 1px solid var(--border); }
+.certifications .section-title { margin-bottom: 32px; }
+section[id] { scroll-margin-top: 64px; }
+
 .card-meta {
   display: flex;
   justify-content: space-between;

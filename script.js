@@ -1,5 +1,21 @@
 const projects = [
   {
+    name: "Bumperbot",
+    description: "In progress. A differential-drive mobile robot in ROS 2 Jazzy and C++, designed to run on a Raspberry Pi and Arduino and to be simulated in Gazebo. The workspace is set up, with odometry, sensor fusion, SLAM, and Nav2 navigation on the roadmap. Robot design adapted from AntoBrandi's Bumperbot.",
+    language: "C++",
+    category: "robotics",
+    video: null,
+    url: "https://github.com/keyonai/bumperbot"
+  },
+  {
+    name: "ROS 2 Odometry and Control",
+    description: "In progress. Learning differential-drive robot fundamentals in ROS 2 Jazzy with Python. So far it has publisher, subscriber, and parameter nodes and a URDF robot model viewed in RViz. Currently adding a can on top of the robot and launching it in Gazebo, with odometry and Kalman filter sensor fusion planned. Robot design adapted from AntoBrandi's Bumperbot.",
+    language: "Python",
+    category: "robotics",
+    video: null,
+    url: "https://github.com/keyonai/ros2-odometry-control"
+  },
+  {
     name: "Document Q&A RAG API Service",
     description: "FastAPI service for asking questions about pharmaceutical PDFs. It splits a file into separate documents, classifies each one, and answers with page citations using a local Qwen 2.5 model. Scored 20/20 on a 20-question evaluation, with tests, CI, and Docker.",
     language: "Python",
@@ -107,7 +123,7 @@ const projects = [
   },
   {
     name: "YOLO MiDaS C++",
-    description: "Real-time C++ app combining YOLOv8 object detection with MiDaS depth estimation, labeling each detected object as Close, Mid, or Far.",
+    description: "Real-time C++ app combining YOLOv8 object detection with MiDaS depth estimation, labeling each detected object as Close, Mid, or Far by its relative depth in the scene.",
     language: "C++",
     category: "computer-vision",
     video: null,
@@ -153,6 +169,49 @@ const categoryLabels = {
   "robotics": "Robotic Software"
 };
 
+// Add entries as { name, issuer, date, url } (url is optional).
+const certifications = [
+  {
+    name: "Pfizer Advanced: AI-Powered Document Insights & Data Extraction Externship",
+    issuer: "Certificate of completion from Extern",
+    date: "September 7, 2026",
+    url: "certificates/pfizer-externship-certificate.pdf"
+  },
+  {
+    name: "AWS Certified AI Practitioner",
+    issuer: "Amazon Web Services",
+    date: "Planned for February 2027"
+  },
+  {
+    name: "AWS Certified Developer - Associate",
+    issuer: "Amazon Web Services",
+    date: "Planned for March 2027"
+  }
+];
+
+const certGrid = document.getElementById("cert-grid");
+
+if (certifications.length === 0) {
+  certGrid.innerHTML = `
+    <div class="card placeholder">
+      <h3>Coming soon</h3>
+      <p>Certificates and certifications will be listed here.</p>
+    </div>
+  `;
+} else {
+  certifications.forEach(c => {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `
+      <h3>${c.name}</h3>
+      <p>${c.issuer}</p>
+      <span class="lang">${c.date}</span>
+      ${c.url ? `<a class="card-link" href="${c.url}" target="_blank" rel="noopener">View certificate &rarr;</a>` : ""}
+    `;
+    certGrid.appendChild(card);
+  });
+}
+
 const grid = document.getElementById("project-grid");
 const categoryTabs = document.querySelectorAll(".tabs[aria-label='Project categories'] .tab");
 const languageTabsContainer = document.getElementById("language-tabs");
@@ -190,17 +249,6 @@ function updateLanguageTabAvailability() {
 
 function renderProjects() {
   grid.innerHTML = "";
-
-  if (activeCategory === "robotics") {
-    const card = document.createElement("div");
-    card.className = "card placeholder";
-    card.innerHTML = `
-      <h3>${categoryLabels[activeCategory]} — coming soon</h3>
-      <p>I'm currently building out ${categoryLabels[activeCategory].toLowerCase()} projects. Check back soon.</p>
-    `;
-    grid.appendChild(card);
-    return;
-  }
 
   const list = projects.filter(p => {
     const matchesCategory = activeCategory === "all" || p.category === activeCategory;
