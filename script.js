@@ -168,7 +168,7 @@ const featuredNames = [
   "Document Q&A RAG API Service",
   "Pump Failure Anomaly Detection",
   "Jet Engine Remaining-Life Prediction",
-  "Bumperbot"
+  "ROS 2 Odometry and Control"
 ];
 
 // Listed compactly under "More projects".
